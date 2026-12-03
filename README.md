@@ -9,7 +9,7 @@
 
 ![GitHub Profile Views](https://gitviews.com/user/<TheUnreturning>.svg?label=Watches&style=flat-square&label-color=%232A2028&color=%23AC1C0B)
 
-$\color{#910F07}{\textbf{“ Nevertheless I long—I pine, all my days— ”}}$
+$\color{#910F07}{\textbf{୨୧}}$
 
 ![](https://file.garden/aPvAQU9PkXWKuMWE/Untitled38_20261203225720.png)
   
