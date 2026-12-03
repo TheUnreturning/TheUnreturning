@@ -12,8 +12,6 @@
 
 ![](https://file.garden/aPvAQU9PkXWKuMWE/Untitled38_20261203230313.png)
 
-$\color{#D33F0C}{꒰}}$ ![ata](https://img.shields.io/badge/atabook%E2%A0%80-square?style=flat-square&labelColor=%23491914&color=%23491914&link=https%3A%2F%2Ftheunreturning.atabook.org%2F) $\color{#D2A688}{︵}}$
-
 
   
 ![](https://file.garden/aPvAQU9PkXWKuMWE/Untitled36_20261203222715.png)
