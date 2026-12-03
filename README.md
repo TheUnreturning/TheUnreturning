@@ -12,7 +12,7 @@
 
 ![](https://file.garden/aPvAQU9PkXWKuMWE/Untitled38_20261203230313.png)
 
-$\color{#D33F0C}{\textbf{꒰}}$ [atabook](https://theunreturning.atabook.org/) $\color{#E1B18C}{\textbf{︵}}$
+$\color{#D33F0C}{\textbf{꒰}}$ [atabook](https://theunreturning.atabook.org/) $\color{#E1B18C}{\textbf{︵}}$ [pluralkit](https://pluralkit.xyz/f/xaaecx) $\color{#D33F0C}{\textbf{꒱}}$
 
 ![](https://file.garden/aPvAQU9PkXWKuMWE/Untitled38_20261203230910.png)
 
